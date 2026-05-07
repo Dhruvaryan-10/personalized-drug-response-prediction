@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.idea/
+.vscode/
+.DS_Store
+data/raw/
+*.pkl
+*.pth
+*.zip
+
+data/processed/ml_dataset.csv
+data/processed/expression_features.csv
